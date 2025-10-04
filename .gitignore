@@ -1,0 +1,9 @@
+cat > .gitignore <<'EOF'
+DerivedData/
+build/
+*.xcworkspace/xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+.build/
+Pods/
+.DS_Store
